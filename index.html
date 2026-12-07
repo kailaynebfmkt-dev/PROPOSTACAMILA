@@ -161,7 +161,7 @@ section,header{position:relative;z-index:1}
   <div class="ent">
     <div class="rv"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="7" width="34" height="24" rx="3" fill="#e9ebef"/><rect x="7" y="11" width="26" height="16" fill="#ffc400"/><rect x="15" y="31" width="10" height="5" fill="#e9ebef"/></svg><h3>Site institucional</h3><p>A apresentação da empresa e do sistema para quem pesquisa antes de contratar.</p></div>
     <div class="rv"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="3" width="22" height="34" rx="4" fill="#e9ebef"/><rect x="12" y="8" width="16" height="18" fill="#ffc400"/><rect x="13" y="29" width="14" height="4" rx="2" fill="#0d6b3c"/></svg><h3>Página de vendas</h3><p>Página separada da campanha, com o cadastro para o teste grátis de 10 dias.</p></div>
-    <div class="rv"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" rx="9" fill="#e9ebef"/><circle cx="20" cy="20" r="8" fill="none" stroke="#ffc400" stroke-width="4"/><circle cx="29" cy="11" r="2.5" fill="#ffc400"/></svg><h3>Redes sociais</h3><p>Instagram e LinkedIn com planejamento, posts, Reels e estratégia mensal.</p></div>
+    <div class="rv"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" rx="9" fill="#e9ebef"/><circle cx="20" cy="20" r="8" fill="none" stroke="#ffc400" stroke-width="4"/><circle cx="29" cy="11" r="2.5" fill="#ffc400"/></svg><h3>Redes sociais</h3><p>Empresa e perfil da Camila, com planejamento, posts, Reels e estratégia mensal.</p></div>
     <div class="rv"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="24" width="7" height="12" fill="#e9ebef"/><rect x="16" y="16" width="7" height="20" fill="#e9ebef"/><rect x="27" y="7" width="7" height="29" fill="#ffc400"/></svg><h3>Tráfego pago</h3><p>Anúncios segmentados para donos de transportadora e gestores de frota.</p></div>
   </div>
   <div class="goal rv"><b>Objetivo</b><p>Colocar o sistema no mercado e trazer empresas do transporte cadastradas para testar, prontas para o plano de implementação.</p></div>
@@ -178,11 +178,16 @@ section,header{position:relative;z-index:1}
 .tagr{display:inline-block;background:var(--yel);color:#1d2026;font:800 14px/1 Archivo;padding:5px 9px;border-radius:5px;margin-bottom:8px}
 .free strong{color:var(--yel)}
 .alt{font-size:15px;color:#b4bac4;margin:4px 2px 0}
-.tot{margin-top:22px;background:var(--yel);color:#1d2026;border-radius:14px;padding:clamp(22px,3vw,30px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:center}
+.opt{margin:40px 0 14px}
+.tot{background:var(--yel);color:#1d2026;border-radius:14px;padding:clamp(22px,3vw,30px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:center}
+.pack dl{margin:0}.pack dl div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+.pack dd{margin:0;white-space:nowrap;font-weight:700}.pack .sum{border:0;font-weight:800;font-size:21px;color:var(--yel)}
+.pack .after{grid-column:1/-1;margin:0;padding-top:16px;border-top:1px solid var(--line)}.pack .after b{color:var(--yel);white-space:nowrap}
 .tot p{margin:0;font-weight:600}
 .tot .big{font:800 clamp(42px,5.4vw,60px)/1 Archivo;margin:4px 0;white-space:nowrap}
 .tot small{font-size:15px}
-@media(max-width:760px){.row{grid-template-columns:1fr}.val{text-align:left}.tot{grid-template-columns:1fr}}
+@media(max-width:900px){.tot{grid-template-columns:1fr}}
+@media(max-width:760px){.row{grid-template-columns:1fr}.val{text-align:left}}
 </style>
 <section class="band dark" id="investimento"><div class="wrap">
   <div class="rv">
@@ -192,15 +197,32 @@ section,header{position:relative;z-index:1}
   <div class="svc">
     <article class="row rv"><div><h3>Site institucional cinematográfico</h3><ul><li>Visual animado de estrada e tecnologia</li><li>Como o sistema funciona e plano de implementação</li><li>História da fundadora</li><li>WhatsApp e agendamento de demonstração</li><li>Pronto para celular e Google</li></ul></div><div class="val"><strong>R$ 2.990</strong><span>valor único</span></div></article>
     <article class="row rv"><div><h3>Página de vendas do teste grátis</h3><ul><li>Página única para quem vem dos anúncios</li><li>Formulário de cadastro para o teste</li><li>Aviso de novo cadastro no WhatsApp</li><li>Perguntas frequentes</li><li>Pixel para medir os anúncios</li></ul></div><div class="val"><strong>R$ 1.200</strong><span>valor único</span></div></article>
-    <article class="row rec rv"><div><span class="tagr">Plano recomendado</span><h3>Gestão de redes sociais, plano Intermediário</h3><ul><li>3 posts por semana</li><li>Gestão completa dos perfis</li><li>Planejamento e estratégia do mês seguinte</li><li>Roteiros de Reels</li><li>Relatório mensal</li></ul></div><div class="val"><strong>R$ 880</strong><span>por mês</span></div></article>
-    <article class="row free rv"><div><h3>Gestão de tráfego pago</h3><ul><li>Criação e otimização dos anúncios</li><li>Segmentação para o setor de transporte</li><li>Verba dos anúncios paga direto à plataforma</li></ul></div><div class="val"><strong>Incluso</strong><span>no plano Intermediário</span></div></article>
+    <article class="row rec rv"><div><span class="tagr">Plano recomendado</span><h3>Redes sociais da empresa, plano Intermediário</h3><ul><li>3 posts por semana</li><li>Gestão completa dos perfis</li><li>Planejamento e estratégia do mês seguinte</li><li>Roteiros de Reels</li><li>Relatório mensal</li></ul></div><div class="val"><strong>R$ 880</strong><span>por mês</span></div></article>
+    <article class="row rec rv"><div><h3>Redes sociais do perfil da Camila, plano Intermediário</h3><ul><li>3 posts por semana</li><li>Gestão completa do perfil</li><li>Planejamento e estratégia do mês seguinte</li><li>Roteiros de Reels</li><li>Relatório mensal</li><li>Tráfego pago opcional, sem custo de gestão</li></ul></div><div class="val"><strong>R$ 880</strong><span>por mês</span></div></article>
+    <article class="row free rv"><div><h3>Gestão de tráfego pago</h3><ul><li>Criação e otimização dos anúncios</li><li>Segmentação para o setor de transporte</li><li>Opcional no perfil da Camila</li><li>Verba dos anúncios paga direto à plataforma</li></ul></div><div class="val"><strong>Incluso</strong><span>nas duas gestões</span></div></article>
     <p class="alt rv">Outros planos de redes: Essencial a partir de R$ 690/mês · Completo até R$ 3.000/mês.</p>
   </div>
+  <h3 class="opt rv">Opção 1: entrada e mensalidade</h3>
   <div class="tot rv">
     <div><p>Investimento inicial</p><div class="big" data-count="4190">R$ 4.190</div><small>site + página de vendas</small></div>
-    <div><p>Mensalidade</p><div class="big" data-count="880">R$ 880</div><small>redes + tráfego pago incluso</small></div>
-    <p><small>Parcelamento conversado na reunião. A verba de anúncios é paga direto à Meta e ao LinkedIn pela empresa.</small></p>
+    <div><p>Mensalidade</p><div class="big" data-count="1760">R$ 1.760</div><small>empresa R$ 880 + Camila R$ 880</small></div>
+    <div><p>Total no 1º mês</p><div class="big" data-count="5950">R$ 5.950</div><small>depois, R$ 1.760 por mês</small></div>
   </div>
+  <h3 class="opt rv">Opção 2: três primeiros meses em 3 parcelas</h3>
+  <article class="row rec pack rv">
+    <div>
+      <dl>
+        <div><dt>Site institucional</dt><dd>R$ 2.990</dd></div>
+        <div><dt>Página de vendas</dt><dd>R$ 1.200</dd></div>
+        <div><dt>Redes da empresa, 3 meses</dt><dd>R$ 2.640</dd></div>
+        <div><dt>Perfil da Camila, 3 meses</dt><dd>R$ 2.640</dd></div>
+        <div class="sum"><dt>Total</dt><dd>R$ 9.470</dd></div>
+      </dl>
+    </div>
+    <div class="val"><span>3 parcelas de</span><strong>R$ 3.156,67</strong><span>a 3ª fica em R$ 3.156,66</span></div>
+    <p class="after">A partir do 4º mês, paga-se somente a mensalidade das gestões: <b>R$ 1.760 por mês</b>.</p>
+  </article>
+  <p class="alt rv">Tráfego pago incluso nas duas opções. A verba de anúncios é paga direto à plataforma, fora destes valores.</p>
 </div></section>
 
 <style>
